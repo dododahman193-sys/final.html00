@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر العطور | تواصل معنا</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">متجر العطور</a>
+      <nav aria-label="التنقل الرئيسي">
+        <ul class="nav-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="collection.html">المجموعة</a></li>
+          <li><a href="product.html">تفاصيل المنتج</a></li>
+          <li><a href="contact.html" class="active">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="section-title">تواصل معنا</h1>
+      <form class="contact-form" action="#" method="post">
+        <div class="form-group">
+          <label for="name">الاسم الكامل</label>
+          <input type="text" id="name" name="name" required placeholder="اكتب اسمك">
+        </div>
+
+        <div class="form-group">
+          <label for="email">البريد الإلكتروني</label>
+          <input type="email" id="email" name="email" required placeholder="name@example.com">
+        </div>
+
+        <div class="form-group">
+          <label for="perfume">العطر المطلوب</label>
+          <select id="perfume" name="perfume">
+            <option value="oud-royal">عود رويال</option>
+            <option value="amber-elixir">عنبر إكسير</option>
+            <option value="velvet-rose">فيلفيت روز</option>
+            <option value="noir-musk">نوار مسك</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">الرسالة</label>
+          <textarea id="message" name="message" rows="5" required placeholder="اكتب استفسارك أو ملاحظاتك"></textarea>
+        </div>
+
+        <button type="submit" class="btn">إرسال الطلب</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>متجر العطور — جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+</body>
+</html>
